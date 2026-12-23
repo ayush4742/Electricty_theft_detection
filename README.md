@@ -29,7 +29,7 @@ A full-stack application that detects abnormal electricity usage (possible theft
 
 ## Requirements
 
-- Python 3.9+ (backend)
+- Python 3.9-3.12 (backend; Python 3.11 recommended)
 - Node.js 18+ / npm (frontend)
 
 ## Backend — quick start
@@ -38,12 +38,13 @@ A full-stack application that detects abnormal electricity usage (possible theft
 
 ```bash
 cd backend
-python -m venv .venv
 # Windows
+py -3.11 -m venv .venv
 .venv\Scripts\activate
 # macOS / Linux
-# source .venv/bin/activate
-pip install -r requirements.txt
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
 2. Make sure the model artifacts referenced in `backend/config.py` exist (joblib files for `MODEL_PATH`, `SCALER_PATH`, `IMPUTER_PATH`).
