@@ -199,9 +199,9 @@ const AssistantPage = () => {
           color={status.model_ready ? 'success' : 'warning'}
           variant="outlined"
           icon={status.model_ready ? undefined : <CircularProgress size={11} sx={{ ml: 1 }} />}
-          label={
-            status.model_ready ? `Local model · ${status.model}` : `Loading ${status.model}…`
-          }
+          // label={
+          //   status.model_ready ? `Local model · ${status.model}` : `Loading ${status.model}…`
+          // }
         />
       );
     }

@@ -17,3 +17,5 @@ backend/.env
 !.env.example
 !backend/.env.example
 data1.csv 
+
+.venv/
